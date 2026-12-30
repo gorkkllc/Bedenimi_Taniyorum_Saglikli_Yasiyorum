@@ -50,8 +50,8 @@ Geliştirme sürecinde bir **pedagog ile ön görüşme** gerçekleştirilmiş; 
 | Alan | Açıklama | Durum |
 | :--- | :--- | :--- |
 | **Giriş ve Karakter Seçimi** | Başlangıç ekranı ve kız/erkek çocuk ekranlarına geçiş | **Tamamlandı** |
-| **Organ Modülleri** | Her ekranda 10 organ. Seçilen organın 3 adımlık bilgisi (Görevi, Nasıl Çalışır?, Eğlenceli Bilgi) sırayla gösterilir, organ bedendeki yerinde belirir. Anlatım bitene kadar diğer düğmeler kilitlenir | **Tamamlandı** |
-| **Sesli Anlatım** | Her bilgi adımı için ayrı seslendirme, toplam 33 kayıt | **Tamamlandı** |
+| **Organ Modülleri** | Her ekranda 10 organ: pankreas, mesane, mide, karaciğer, kalp, böbrek, beyin, bağırsak, akciğer ve üreme organları (kız ekranında rahim). Organların adları altlarında yazar. Seçilen organın 3 adımlık bilgisi (Görevi, Nasıl Çalışır?, Eğlenceli Bilgi) sırayla gösterilir, organ bedendeki yerinde belirir. Anlatım bitene kadar diğer düğmeler kilitlenir | **Tamamlandı** |
+| **Sesli Anlatım** | Her bilgi adımı için ayrı seslendirme, toplam 33 kayıt. Seslendiren: Görkem Kılıç | **Tamamlandı** |
 | **İlerleme ve Rozet** | Renkli ilerleme çubuğu, sonuna kadar dinlenen organlarda yeşil tik, hepsi dinlenince "Organ Uzmanı" rozeti | **Tamamlandı** |
 | **Test Bölümü** | *"Nefes almamızı sağlayan organ hangisi?"* gibi resimli sorular. Her testte 9 sorudan 5'i karışık sırayla gelir | **Tamamlandı** |
 | **Organ Yerleştirme Oyunu** | 9 organ, üçerli gruplar hâlinde bedendeki soluk izlerinin üstüne sürüklenir | **Tamamlandı** |
@@ -161,6 +161,7 @@ Aşağıdaki yol haritası, ders takvimine göre tamamlanan ve planlanan adımla
   * **Google Gemini (Blueprint ve Dokümantasyon Desteği):** Unreal Engine 5 UMG Blueprint etkileşim kurgusu (ekran geçişleri, zamanlayıcı akışı ve doktor konuşma döngüsü) ve proje dokümantasyonunun düzenlenmesinde destek alınmıştır.
   * **Claude (Geliştirme Desteği):** Organ kilitleme ve ilerleme sistemi, test bölümü, organ yerleştirme oyunu, ayarlar ekranı, rozet, fon müziği, ekran düzeni, yazım denetimi, Windows paketi ve bu dokümanın güncellenmesi öğrencinin istekleri doğrultusunda Claude ile yapılmıştır.
   * **Kontrol Süreci:** Ara değerlendirme sürümündeki Blueprint düğümleri öğrenci tarafından kurulup test edilmiştir. Sonraki eklemeler öğrencinin istek ve geri bildirimleriyle şekillenmiştir.
+* **Seslendirme:** Oyundaki bütün anlatımları Görkem Kılıç seslendirmiştir.
 * **Yazı Tipi:** Baloo 2 (SIL Open Font License).
 
 ---
