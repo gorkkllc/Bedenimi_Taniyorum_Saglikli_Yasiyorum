@@ -1,0 +1,22 @@
+name: Final surumunu yenile
+on:
+  push:
+    branches: [indir]
+    paths: ['.github/workflows/yenile.yml']
+permissions:
+  contents: write
+jobs:
+  yenile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - name: Zip dosyasini yenile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "cfef553a50fe2f187ce0e097d50396bfa8d62531404bbd38e8324b7317f01c0b  BedenimiTaniyorum_Windows.zip" | sha256sum -c -
+          mv BedenimiTaniyorum_Windows.zip DijitalOyunProjesi_GorkemKilic_FINAL.zip
+          gh release upload v1.0-final DijitalOyunProjesi_GorkemKilic_FINAL.zip --repo "$GITHUB_REPOSITORY" --clobber
