@@ -53,8 +53,8 @@ Geliştirme sürecinde bir **pedagog ile ön görüşme** gerçekleştirilmiş; 
 | **Organ Modülleri** | Her ekranda 10 organ. Seçilen organın 3 adımlık bilgisi (Görevi, Nasıl Çalışır?, Eğlenceli Bilgi) sırayla gösterilir, organ bedendeki yerinde belirir. Anlatım bitene kadar diğer düğmeler kilitlenir | **Tamamlandı** |
 | **Sesli Anlatım** | Her bilgi adımı için ayrı seslendirme, toplam 33 kayıt | **Tamamlandı** |
 | **İlerleme ve Rozet** | Renkli ilerleme çubuğu, sonuna kadar dinlenen organlarda yeşil tik, hepsi dinlenince "Organ Uzmanı" rozeti | **Tamamlandı** |
-| **Test Bölümü** | *"Nefes almamızı sağlayan organ hangisi?"* gibi 5 resimli soru | **Tamamlandı** |
-| **Organ Yerleştirme Oyunu** | 9 organın bedendeki soluk izinin üstüne sürüklenmesi | **Tamamlandı** |
+| **Test Bölümü** | *"Nefes almamızı sağlayan organ hangisi?"* gibi resimli sorular. Her testte 9 sorudan 5'i karışık sırayla gelir | **Tamamlandı** |
+| **Organ Yerleştirme Oyunu** | 9 organ, üçerli gruplar hâlinde bedendeki soluk izlerinin üstüne sürüklenir | **Tamamlandı** |
 | **Ayarlar ve Müzik** | Ses düzeyi, müziği açıp kapatma, anlatım sırasında kısılan fon müziği | **Tamamlandı** |
 | **Hedef Kullanıcı Testi** | İlkokul öğrencileriyle uygulamalı test | **Planlandı** |
 
@@ -80,7 +80,7 @@ Geliştirme sürecinde bir **pedagog ile ön görüşme** gerçekleştirilmiş; 
 
 *Bu bölüm projeyi Unreal Engine içinde açmak isteyenler içindir. Yalnızca oynamak için yukarıdaki indirme bağlantısı yeterlidir.*
 
-* Unreal Engine 5.4 Editörü
+* Unreal Engine 5.4
 * Git veya GitHub Desktop
 * Standart fare (Mouse) girişine sahip Windows bilgisayar *(Projede harici sensör, API veya özel kontrolcü kullanılmamaktadır)*
 
@@ -100,7 +100,7 @@ cd Bedenimi_Taniyorum_Saglikli_Yasiyorum
 
 ### Oyunu Deneyin
 
-1. Giriş ekranında **Başla** düğmesine tıklayın.
+1. Giriş ekranının ortasındaki renkli oynat düğmesine tıklayın.
 2. **Kız** ya da **Erkek** karakterini seçin.
 3. Üstteki organlardan birine tıklayın, üç adımlık anlatımı dinleyin.
 4. Bütün organları sonuna kadar dinleyince "Organ Uzmanı" rozeti çıkar.
@@ -131,9 +131,9 @@ Oynanabilir Windows sürümü ve ara değerlendirme prototipi [Releases](https:/
 
 ## Geliştirme Yol Haritası
 
-Aşağıdaki yol haritası, ders takvimine göre tamamlanan adımları ve final teslimine kadar hedeflenen yönü özetlemektedir:
+Aşağıdaki yol haritası, ders takvimine göre tamamlanan ve planlanan adımları özetlemektedir:
 
-* [x] **1–2. Haftalar (Araştırma):** Hedef kitle (7–10 yaş) analizi, GitHub deposunun açılması, ilk README ve proje yapısının oluşturulması *(Sorumlu: Görkem Kılıç)*
+* [x] **1–2. Haftalar (Araştırma):** Hedef kitle analizi, GitHub deposunun açılması, ilk README ve proje yapısının oluşturulması *(Sorumlu: Görkem Kılıç)*
 * [x] **3–4. Haftalar (Tasarım):** Çekirdek döngü ve ekran akışı tasarımı, pedagog ön görüşmesi, kız/erkek karakter seçimi ve 2D arayüz taslakları *(Sorumlu: Görkem Kılıç)*
 * [x] **5–7. Haftalar (İlk Prototip / Ara Değerlendirme):** Giriş, karakter seçimi ve bilgi ekranlarının UMG ile kurulması; 10 organ görselinin hazırlanması ve **Akciğer** etkileşiminin (10'ar sn 3 aşamalı metin + doktor animasyon döngüsü) kodlanması *(Sorumlu: Görkem Kılıç)*
 * [x] **9–12. Haftalar (Üretim):** Kalan 9 organ butonunun modüler yapıya bağlanması ve her bilgi kartına sesli anlatım eklenmesi *(Sorumlu: Görkem Kılıç)*
@@ -155,11 +155,11 @@ Aşağıdaki yol haritası, ders takvimine göre tamamlanan adımları ve final 
 
 ## Kaynaklar, Katkı ve Yapay Zekâ Beyanı
 
-* **Katkı Dağılımı:** Proje bireysel olarak yürütülmüş olup oyun tasarımı, UMG arayüz kurgusu, Blueprint kodlaması ve dokümantasyon süreçlerinin tamamı **Görkem Kılıç (%100)** tarafından gerçekleştirilmiştir.
+* **Katkı Dağılımı:** Proje bireysel olarak yürütülmüş olup oyun tasarımı, UMG arayüz kurgusu, Blueprint kodlaması ve dokümantasyon süreçleri **Görkem Kılıç (%100)** tarafından, aşağıda belirtilen yapay zekâ araçlarının desteğiyle gerçekleştirilmiştir.
 * **Kullanılan Yapay Zekâ Araçları ve Öğrenci Kontrolü:**
   * **ChatGPT ve Google Gemini (Görsel Üretimi ve Metin Sadeleştirme):** Oyundaki kız/erkek çocuk karakterleri, rehber doktor ve 10 iç organ illüstrasyonlarının üretimi ile eğitici metinlerin ilkokul düzeyine sadeleştirilmesinde kullanılmıştır.
   * **Google Gemini (Blueprint ve Dokümantasyon Desteği):** Unreal Engine 5 UMG Blueprint etkileşim kurgusu (ekran geçişleri, zamanlayıcı akışı ve doktor konuşma döngüsü) ve proje dokümantasyonunun düzenlenmesinde destek alınmıştır.
-  * **Claude (Geliştirme Desteği):** Organ kilitleme ve ilerleme sistemi, test bölümü, organ yerleştirme oyunu, ayarlar ekranı, rozet, fon müziği, ekran düzeni, Windows paketi ve bu dokümanın güncellenmesi öğrencinin istekleri doğrultusunda Claude ile yapılmıştır.
+  * **Claude (Geliştirme Desteği):** Organ kilitleme ve ilerleme sistemi, test bölümü, organ yerleştirme oyunu, ayarlar ekranı, rozet, fon müziği, ekran düzeni, yazım denetimi, Windows paketi ve bu dokümanın güncellenmesi öğrencinin istekleri doğrultusunda Claude ile yapılmıştır.
   * **Kontrol Süreci:** Ara değerlendirme sürümündeki Blueprint düğümleri öğrenci tarafından kurulup test edilmiştir. Sonraki eklemeler öğrencinin istek ve geri bildirimleriyle şekillenmiştir.
 * **Yazı Tipi:** Baloo 2 (SIL Open Font License).
 
@@ -185,6 +185,6 @@ Bu depo, projenin haftalık geliştirme sürecini şeffaf biçimde belgelemek ve
 
 ## Lisans
 
-Bu depo için henüz açık kaynaklı bir lisans seçilmemiştir. Bir lisans eklenene kadar tüm hakları proje geliştiricisine (`Görkem Kılıç`) aittir; izinsiz çoğaltma veya ticari kullanım varsayılmamalıdır.
+Bu depo için henüz açık kaynaklı bir lisans seçilmemiştir. Bir lisans eklenene kadar tüm haklar proje geliştiricisine (`Görkem Kılıç`) aittir; izinsiz çoğaltma veya ticari kullanım varsayılmamalıdır.
 
 *Unreal Engine ve keşfederek öğrenme merakıyla geliştirilmiştir.*
