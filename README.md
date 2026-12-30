@@ -13,9 +13,9 @@
 
 ## Oyunu İndir ve Oyna
 
-**[Oyunu indir (Windows, yaklaşık 200 MB)](https://github.com/gorkkllc/Bedenimi_Taniyorum_Saglikli_Yasiyorum/raw/indir/BedenimiTaniyorum_Windows.zip)**
+**[Oyunu indir (Windows, yaklaşık 200 MB)](https://github.com/gorkkllc/Bedenimi_Taniyorum_Saglikli_Yasiyorum/releases/download/v1.0-final/DijitalOyunProjesi_GorkemKilic_FINAL.zip)**
 
-1. İndirilen `BedenimiTaniyorum_Windows.zip` dosyasını bir klasöre çıkarın.
+1. İndirilen `DijitalOyunProjesi_GorkemKilic_FINAL.zip` dosyasını bir klasöre çıkarın.
 2. `BedenimiTaniyorum` klasöründeki `BedenimiTaniyorum.exe` dosyasına çift tıklayın.
 3. Oyun fareyle oynanır. Çıkmak için `Alt + F4` tuşlarına basın.
 
@@ -125,7 +125,7 @@ Bedenimi_Taniyorum_Saglikli_Yasiyorum/
 └── README.md
 ```
 
-Oynanabilir Windows sürümü `indir` dalındadır.
+Oynanabilir Windows sürümü ve ara değerlendirme prototipi [Releases](https://github.com/gorkkllc/Bedenimi_Taniyorum_Saglikli_Yasiyorum/releases) bölümündedir.
 
 ---
 
