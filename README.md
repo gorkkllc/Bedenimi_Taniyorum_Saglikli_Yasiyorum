@@ -56,7 +56,7 @@ Geliştirme sürecinde bir **pedagog ile ön görüşme** gerçekleştirilmiş; 
 | **Test Bölümü** | *"Nefes almamızı sağlayan organ hangisi?"* gibi resimli sorular. Her testte 9 sorudan 5'i karışık sırayla gelir | **Tamamlandı** |
 | **Organ Yerleştirme Oyunu** | 9 organ, üçerli gruplar hâlinde bedendeki soluk izlerinin üstüne sürüklenir | **Tamamlandı** |
 | **Ayarlar ve Müzik** | Ses düzeyi, müziği açıp kapatma, anlatım sırasında kısılan fon müziği | **Tamamlandı** |
-| **Hedef Kullanıcı Testi** | İlkokul öğrencileriyle uygulamalı test | **Planlandı** |
+| **Hedef Kullanıcı Testi** | 8 yaş, 2. sınıftan 4 katılımcıyla soru formu uygulandı; anonim sonuçlar ve sınırlılıklar raporlandı | **Tamamlandı** |
 
 > *Not: Üreme organları anlatım ekranlarında yer alır, test ve yerleştirme oyununda sorulmaz.*
 
@@ -149,7 +149,7 @@ Aşağıdaki yol haritası, ders takvimine göre tamamlanan ve planlanan adımla
 * **Pedagog Ön Görüşmesi Bulguları (Tamamlandı):**
   * *Bulgu 1:* Gerçekçi anatomik organ çizimlerinin ilkokul öğrencilerinde korku ve çekince oluşturabileceği belirlenmiştir. → *Düzeltme:* Tüm organ ve karakter çizimleri sıcak, pastel tonlu ve çocuk dostu 2D illüstrasyonlarla yenilenmiştir.
   * *Bulgu 2:* Uzun metin bloklarının çocukların okuma hızını zorladığı tespit edilmiştir. → *Düzeltme:* Açıklamalar sadeleştirilerek yaklaşık 12'şer saniyelik 3 kısa adıma bölünmüş, her adıma sesli anlatım eklenmiştir.
-* **Hedef Kullanıcı Testi (Planlanan):** En az 3 ilkokul öğrencisi ile uygulamalı test yapılacak; katılımcılar anonim kodlarla (`K1`, `K2`, `K3`) raporlanarak gözlenen bulgulara göre iyileştirmeler uygulanacaktır.
+* **Hedef Kullanıcı Testi (Tamamlandı):** 8 yaş, 2. sınıf düzeyinde 4 katılımcı ile 9 organ sorusu uygulandı. Toplam sonuç 25/36 doğru (%69,4); karaciğer ve pankreas görevleri en çok tekrar gerektiren konular oldu. Katılımcılar K1–K4 kodlarıyla raporlandı. Bu tek oturumluk uygulama ön test/son test içermediğinden öğrenme etkisini kanıtlamaz. Ayrıntılar: [anonim kullanıcı testi sonuçları](testler/kullanici_testi_sonuclari.md).
 
 ---
 
