@@ -6,7 +6,7 @@
 - Hedef grup: 8 yaş, 2. sınıf
 - Uygulama tarihi: 30.12.2026
 - Ölçüm: 9 organ ve görev sorusu
-- Gizlilik: Katılımcılar K1–K4 kodlarıyla gösterilmiştir. İsimler, ekran seçimi ve katılımcıyı doğrudan tanımlayabilecek bilgiler depoya eklenmemiştir.
+- Gizlilik: Katılımcılar K1–K4 kodlarıyla gösterilmiştir. İsimler, ekran seçimi ve katılımcıyı doğrudan tanımlayabilecek bilgiler depoya eklenmemiştir. Anonim bireysel özetler [`testler/anonim_form_ozetleri/`](anonim_form_ozetleri/) altındadır.
 
 ## Sonuçlar
 
@@ -28,13 +28,13 @@ Dört katılımcının tamamı dokuz soruyu bitirdi. Formlarda uygulama süresi 
 | Kalp | 3/4 |
 | Akciğer | 4/4 |
 | Mide | 4/4 |
-| Bağırsak | 3/4 |
+| Bağırsak | 2/4 |
 | Karaciğer | 1/4 |
 | Böbrek | 2/4 |
 | Mesane | 3/4 |
-| Pankreas | 1/4 |
+| Pankreas | 2/4 |
 
-Karaciğer ve pankreas görevleri en çok tekrar gerektiren konular oldu. Böbrek de ek açıklama ve tekrar açısından öne çıktı. Sonraki içerik düzenlemesinde bu üç organın anlatımını daha kısa cümlelere bölmek, görevlerini görsel bir örnekle desteklemek ve tekrar dinleme/önceki bilgiye dönme kontrollerini görünür kılmak önerilir.
+Karaciğer görevi en fazla tekrar gerektiren konuydu. Bağırsak, böbrek ve pankreas görevleri de dört katılımcıdan ikisinde tekrar gerektirdi. Sonraki içerik düzenlemesinde bu konuların anlatımını daha kısa cümlelere bölmek, görevleri görsel örneklerle desteklemek ve tekrar dinleme/önceki bilgiye dönme kontrollerini görünür kılmak önerilir.
 
 ## Yorum ve sınırlar
 
@@ -42,4 +42,5 @@ Bu formlar tek oturumdaki soru yanıtlarını ve uygulayıcı gözlemlerini kayd
 
 ## Gizlilik
 
-Kaynak formlardaki çocukların adları bu rapora aktarılmadı. Ham, isim içeren formlar herkese açık GitHub deposuna yüklenmemelidir. Test kayıtlarının saklanması ve yayımlanması için uygun veli bilgilendirmesi/onamının alınmış olması ayrıca doğrulanmalıdır.
+Kaynak formlardaki çocukların adları bu rapora ve bireysel anonim özetlere aktarılmadı. Ham isim içeren formlar herkese açık GitHub deposuna yüklenmemelidir. Test kayıtlarının saklanması ve yayımlanması için uygun veli bilgilendirmesi/onamının alınmış olması ayrıca doğrulanmalıdır.
+
