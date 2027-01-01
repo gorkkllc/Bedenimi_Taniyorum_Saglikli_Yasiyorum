@@ -151,7 +151,7 @@ Aşağıdaki yol haritası, ders takvimine göre tamamlanan ve planlanan adımla
 * [x] **5–7. Haftalar (İlk Prototip / Ara Değerlendirme):** Giriş, karakter seçimi ve bilgi ekranlarının UMG ile kurulması; 10 organ görselinin hazırlanması ve **Akciğer** etkileşiminin (10'ar sn 3 aşamalı metin + doktor animasyon döngüsü) kodlanması *(Sorumlu: Görkem Kılıç)*
 * [x] **9–12. Haftalar (Üretim):** Kalan 9 organ butonunun modüler yapıya bağlanması ve her bilgi kartına sesli anlatım eklenmesi *(Sorumlu: Görkem Kılıç)*
 * [x] **9–12. Haftalar (Ölçme Mekaniği):** Öğrenmeyi sınayan soru-cevap test bölümünün ve organ yerleştirme oyununun eklenmesi *(Sorumlu: Görkem Kılıç)*
-* [ ] **11–13. Haftalar (Kullanıcı Testleri):** Veli onamı ile en az 3 hedef kullanıcı (`K1`, `K2`, `K3`) üzerinde oynanış ve okunabilirlik testlerinin yapılması *(Sorumlu: Görkem Kılıç)*
+* [x] **11–13. Haftalar (Kullanıcı Testleri):** Dört hedef kullanıcıyla oynanış ve okunabilirlik testlerinin uygulanması, sonuçların K1–K4 kodlarıyla anonim raporlanması *(Sorumlu: Görkem Kılıç)*
 * [x] **14–16. Haftalar (Final):** Arayüz iyileştirmeleri, hata düzeltmeleri ve Windows sürümünün hazırlanması *(Sorumlu: Görkem Kılıç)*
 
 ---
@@ -162,7 +162,7 @@ Aşağıdaki yol haritası, ders takvimine göre tamamlanan ve planlanan adımla
 * **Pedagog Ön Görüşmesi Bulguları (Tamamlandı):**
   * *Bulgu 1:* Gerçekçi anatomik organ çizimlerinin ilkokul öğrencilerinde korku ve çekince oluşturabileceği belirlenmiştir. → *Düzeltme:* Tüm organ ve karakter çizimleri sıcak, pastel tonlu ve çocuk dostu 2D illüstrasyonlarla yenilenmiştir.
   * *Bulgu 2:* Uzun metin bloklarının çocukların okuma hızını zorladığı tespit edilmiştir. → *Düzeltme:* Açıklamalar sadeleştirilerek yaklaşık 12'şer saniyelik 3 kısa adıma bölünmüş, her adıma sesli anlatım eklenmiştir.
-* **Hedef Kullanıcı Testi (Tamamlandı):** 8 yaş, 2. sınıf düzeyinde 4 katılımcı ile 9 organ sorusu uygulandı. Toplam sonuç 25/36 doğru (%69,4); karaciğer ve pankreas görevleri en çok tekrar gerektiren konular oldu. Katılımcılar K1–K4 kodlarıyla raporlandı. Bu tek oturumluk uygulama ön test/son test içermediğinden öğrenme etkisini kanıtlamaz. Ayrıntılar: [anonim kullanıcı testi sonuçları](testler/kullanici_testi_sonuclari.md).
+* **Hedef Kullanıcı Testi (Tamamlandı):** 8 yaş, 2. sınıf düzeyinde 4 katılımcı ile 9 organ sorusu uygulandı. Toplam sonuç 25/36 doğru (%69,4); karaciğer görevi en çok tekrar gerektirdi; bağırsak, böbrek ve pankreas görevleri de tekrar gerektirdi. Katılımcılar K1–K4 kodlarıyla raporlandı. Bu tek oturumluk uygulama ön test/son test içermediğinden öğrenme etkisini kanıtlamaz. Ayrıntılar: [anonim kullanıcı testi sonuçları](testler/kullanici_testi_sonuclari.md).
 
 ---
 
@@ -202,3 +202,10 @@ Bu depo, projenin haftalık geliştirme sürecini şeffaf biçimde belgelemek ve
 Bu depo için henüz açık kaynaklı bir lisans seçilmemiştir. Bir lisans eklenene kadar tüm haklar proje geliştiricisine (`Görkem Kılıç`) aittir; izinsiz çoğaltma veya ticari kullanım varsayılmamalıdır.
 
 *Unreal Engine ve keşfederek öğrenme merakıyla geliştirilmiştir.*
+
+## Brief teslim kontrolü
+
+Ders briefindeki mevcut teslim durumu ve kalan işler [`teslim/README.md`](teslim/README.md) dosyasında tutulur. Ekran görüntüsü, gösterim videosu, kaynak/lisans kaydı ve test sonrası değişiklik kanıtları için ayrı yönergeler `teslim/05_Gosterim_Videosu`–`08_Test_Iyilestirmeleri` klasörlerindedir. Katılımcıların isimli ham formları kamuya açık depoya eklenmemiştir; anonim sonuç özeti [`testler/kullanici_testi_sonuclari.md`](testler/kullanici_testi_sonuclari.md) içindedir.
+
+Mevcut bilgi ekranlarında kullanıcı isteği olan 12 saniye sonunda duraklama, ileri/geri denetimi ve son bilgi tamamlanmadan test düğmesinin gizlenmesi henüz uygulanmış veya doğrulanmış değildir. Bunları tamamlanmış özellik gibi README’de sunmayın.
+
