@@ -25,6 +25,19 @@ Unreal Engine kurmanız gerekmez. Oyun imzasız olduğu için Windows "Windows k
 
 ---
 
+## Ders Teslim Dosyaları
+
+Briefte istenen dosyaları [`teslim/`](teslim/README.md) altında topladım.
+
+| Öğretim elemanının istediği | Dosya / bağlantı | Durum |
+| --- | --- | --- |
+| Proje formu | [Doldurulabilir Word formu](teslim/01_Proje_Formu/Proje_Formu_Doldurulabilir.docx) | Öğrenci doldurup PDF dışa aktaracak |
+| Kullanılan Unreal görselleri | [52 kaynak görsel varlığı](teslim/02_Unreal_Gorselleri/) | `.uasset`/PNG; projede Unreal Engine 5.4 ile açılır |
+| Hedef kullanıcı testi | [Anonim test sonuçları](teslim/03_Kullanici_Testleri/kullanici_testi_sonuclari.md) | Eklendi |
+| Çalışan prototip | [Windows v1.0-final](https://github.com/gorkkllc/Bedenimi_Taniyorum_Saglikli_Yasiyorum/releases/tag/v1.0-final) | Eklendi |
+| Açıklamalı oyun ekranları | [Teslim kontrol listesi](teslim/README.md) | Oyun içinden yakalanıp eklenmeli |
+| 60–90 saniye gösterim videosu | [Video notları](teslim/05_Gosterim_Videosu/README.md) | Henüz eklenmedi |
+| Teste göre yapılan düzeltmeler, son form PDF'si, final commit kimliği | [Teslim kontrol listesi](teslim/README.md) | Final öncesi tamamlanmalı |
 ## Genel Bakış
 
 **Bedenimi Tanıyorum ve Sağlıklı Yaşıyorum**, etkileşimli ortamların ve oyun tabanlı öğrenmenin çocukların insan biyolojisini anlamasına nasıl destek olabileceğini araştıran eğitsel bir 2D oyun projesidir.
@@ -178,7 +191,7 @@ Geri bildirimler, hata bildirimleri ve eğitsel iyileştirme önerileri memnuniy
 
 ## Proje Durumu ve Kapsam
 
-**Bedenimi Tanıyorum ve Sağlıklı Yaşıyorum**, baştan sona oynanabilen, bağımsız bir akademik oyun projesidir. Sonraki adım, hedef yaş grubundaki öğrencilerle kullanıcı testi yapmaktır.
+**Bedenimi Tanıyorum ve Sağlıklı Yaşıyorum**, baştan sona oynanabilen, bağımsız bir akademik oyun projesidir. Dört hedef kullanıcıyla yapılan soru formu uygulamasının anonim sonuçları [`teslim/03_Kullanici_Testleri/`](teslim/03_Kullanici_Testleri/) klasöründedir; testten sonra yapılacak oyun iyileştirmeleri ve final sunum kaydı ayrıca tamamlanmalıdır.
 
 Bu depo, projenin haftalık geliştirme sürecini şeffaf biçimde belgelemek ve ilkokul düzeyinde oyun tabanlı sağlık eğitimi çalışmalarına temel oluşturmak amacıyla hazırlanmıştır.
 
